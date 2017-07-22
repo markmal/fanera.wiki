@@ -6,3 +6,5 @@ This program loads an STL file (for example a model of wing exported from XFLR5)
 2. [Screenshots](https://github.com/markmal/fanera/wiki/Screenshots)
 3. [Installation](https://github.com/markmal/fanera/wiki/Installation)
 4. [Usage](https://github.com/markmal/fanera/wiki/Usage)
+
+![Main window](https://github.com/markmal/fanera/blob/master/screenshot1.png)
