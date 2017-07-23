@@ -14,6 +14,6 @@
 5. Run **fanera.jar** from File Explorer.
   ! Caveat - Java i586 may fail to show preview with error : java.lang.OutOfMemoryError: Java heap space.
  If it happens you have to call it from command line with Xmx parameter, like that :
- *Solution 1: run `fanera.cmd`
- *Solution 2: run in command window: `java -Xmx1024m -jar fanera.jar`
- *Solution 3: set Windows System Environment variable  `_JAVA_OPTIONS` by setting/adding `-Xmx1024m` to it
+ * Solution 1: run `fanera.cmd`
+ * Solution 2: run in command window: `java -Xmx1024m -jar fanera.jar`
+ * Solution 3: set Windows System Environment variable  `_JAVA_OPTIONS` by setting/adding `-Xmx1024m` to it
